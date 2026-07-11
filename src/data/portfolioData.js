@@ -110,7 +110,7 @@ export const projects = [
   id: 1,
   slug: "rentnest-backend",
   name: "RentNest — Rental Property Management API",
-  image: "/project-placeholder-2.svg",
+  image: "/rentNest.png",
   summary:
     "A secure RESTful backend API for rental property management featuring role-based authentication, rental workflows, Stripe payments, and admin analytics.",
   description:
@@ -125,8 +125,8 @@ export const projects = [
     "Stripe",
     "REST API"
   ],
-  liveUrl: "https://your-api.onrender.com",
-  githubUrl: "https://github.com/yourusername/rentnest-backend",
+  liveUrl: "https://rentnest-7.onrender.com/",
+  githubUrl: "https://github.com/md-roqunuzzaman/RentNest",
   challenges:
     "The most challenging part was implementing Stripe Checkout with webhook verification. Since payment confirmation is asynchronous, I securely verified webhook signatures and used Prisma transactions to update payment records and rental statuses atomically, preventing duplicate or inconsistent data.",
   improvements:
@@ -154,27 +154,39 @@ export const projects = [
     "Stripe",
     "Nodemailer",
   ],
-  liveUrl: "https://example.com/easymart",
-  githubUrl: "https://github.com/yourusername/easymart",
+  liveUrl: "https://auth-d5867.web.app/",
+  githubUrl: "https://github.com/md-roqunuzzaman/Easy_mart-grocery-shopping-system",
   challenges:
     "The biggest challenge was implementing a secure authentication and authorization flow across the frontend and backend while integrating Stripe payments. I solved it by combining Firebase Authentication with JWT-based authorization and building protected APIs that ensured only authenticated users could access carts, orders, and payment features.",
   improvements:
     "Future improvements include product reviews and ratings, discount coupons, inventory management, real-time order tracking, and an advanced analytics dashboard for administrators.",
 },
   {
-    id: 3,
-    slug: "devnotes",
-    name: "DevNotes — Markdown Knowledge Base",
-    image: "/project-placeholder-3.svg",
-    summary: "A self-hosted note-taking app for developers with markdown, tags, and full-text search.",
-    description:
-      "DevNotes is a lightweight, self-hosted alternative to Notion for engineers who live in markdown. It supports nested folders, tag-based organization, code blocks with syntax highlighting, and instant full-text search across every note.",
-    stack: ["React", "Vite", "Node.js", "Express", "SQLite", "Prisma"],
-    liveUrl: "https://example.com/devnotes",
-    githubUrl: "https://github.com/yourusername/devnotes-client",
-    challenges:
-      "Full-text search over potentially thousands of markdown notes needed to feel instant. SQLite's FTS5 extension turned out to be more than enough at this scale, avoiding the operational overhead of running a separate search service like Elasticsearch.",
-    improvements:
-      "Considering end-to-end encryption for private notes and a browser extension for quick-capture.",
-  },
+  id: 3,
+  slug: "coffee-store-management-system",
+  name: "Coffee Store Management System — Full-Stack MERN Application",
+  image: "/project3.png",
+  summary:
+    "A full-stack coffee management platform with Firebase authentication, protected routes, and complete CRUD functionality for managing coffee products and users.",
+  description:
+    "Coffee Store Management System is a full-stack MERN application that allows authenticated users to manage coffee products efficiently. Users can log in securely using Firebase Authentication, add new coffee items, update existing products, and delete coffee records. The system also includes a dedicated user management page where registered users can be viewed and removed from the database. The application demonstrates real-world authentication flow, protected routing, REST API integration, and database operations.",
+  stack: [
+    "React",
+    "React Router",
+    "Tailwind CSS",
+    "DaisyUI",
+    "Node.js",
+    "Express.js",
+    "MongoDB Atlas",
+    "Firebase Authentication",
+    "REST API",
+  ],
+  liveUrl: "https://coffee-store-6e352.web.app/",
+  githubUrl: "https://github.com/md-roqunuzzaman/coffee-store-client",
+  
+  challenges:
+    "The main challenge was implementing a secure authentication flow and protecting private routes. I solved it by integrating Firebase Authentication with React Router protected routes and creating backend APIs to perform secure CRUD operations with MongoDB.",
+  improvements:
+    "Future improvements include adding role-based access control, product image upload, coffee category management, search and filtering features, pagination, order management, and an analytics dashboard for better store insights.",
+},
 ];
