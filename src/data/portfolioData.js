@@ -108,29 +108,42 @@ export const experience = [
 export const projects = [
  {
   id: 1,
-  slug: "rentnest-backend",
-  name: "RentNest — Rental Property Management API",
+  slug: "rentnest-fullstack",
+  name: "RentNest — Full Stack Rental Marketplace",
+
   image: "/rentNest.png",
+
   summary:
-    "A secure RESTful backend API for rental property management featuring role-based authentication, rental workflows, Stripe payments, and admin analytics.",
+    "A full-stack rental marketplace platform connecting tenants, landlords, and admins with property management, rental workflows, and online payment capabilities.",
+
   description:
-    "RentNest is a scalable backend application built with Node.js, Express.js, TypeScript, Prisma ORM, and PostgreSQL. The API supports three roles: Tenant, Landlord, and Admin. Tenants can browse properties, submit rental requests, complete payments through Stripe, and leave reviews after successful rentals. Landlords can manage properties and approve or reject rental requests. Administrators can manage users, properties, rental requests, and monitor platform statistics. The project follows a modular architecture with JWT authentication, role-based authorization, centralized error handling, and clean REST API design.",
+    "RentNest is a modern full-stack rental marketplace built with Next.js, TypeScript, Node.js, Express.js, Prisma ORM, and PostgreSQL. The platform supports three user roles: Tenant, Landlord, and Admin. Tenants can browse properties, search and filter listings, submit rental requests, complete payments through Stripe, and leave reviews after successful rentals. Landlords can create, update, and manage properties, review rental requests, and approve or reject applications. Administrators can manage users, properties, rental requests, and monitor platform analytics. The application follows a scalable architecture with JWT authentication, refresh token based session management, role-based authorization, RESTful API design, centralized error handling, and optimized server-side rendering with Next.js.",
+
   stack: [
+    "Next.js",
+    "React.js",
+    "TypeScript",
     "Node.js",
     "Express.js",
-    "TypeScript",
     "PostgreSQL",
     "Prisma ORM",
     "JWT",
     "Stripe",
-    "REST API"
+    "Tailwind CSS",
+    "shadcn/ui"
   ],
-  liveUrl: "https://rentnest-7.onrender.com/",
-  githubUrl: "https://github.com/md-roqunuzzaman/RentNest",
+
+  liveUrl:
+    "https://rent-nest-frontend-tau.vercel.app/",
+
+  githubUrl:
+    "https://github.com/md-roqunuzzaman/RentNest",
+
   challenges:
-    "The most challenging part was implementing Stripe Checkout with webhook verification. Since payment confirmation is asynchronous, I securely verified webhook signatures and used Prisma transactions to update payment records and rental statuses atomically, preventing duplicate or inconsistent data.",
+    "The most challenging part was designing the complete rental workflow with multiple user roles and integrating Stripe payment securely. Implemented JWT authentication with refresh tokens, protected routes, role-based permissions, and Stripe webhook verification to handle asynchronous payment confirmation. Prisma transactions were used to maintain consistent payment and rental status updates.",
+
   improvements:
-    "Future enhancements include Swagger/OpenAPI documentation, Docker containerization, Redis caching, automated testing with Jest, rate limiting, email notifications, and Cloudinary integration for property image management."
+    "Future improvements include adding Swagger/OpenAPI documentation, automated testing with Jest, Docker deployment, Redis caching, rate limiting, email notifications, Cloudinary image management, advanced search with Elasticsearch, and real-time chat between tenants and landlords."
 },
   {
   id: 2,
