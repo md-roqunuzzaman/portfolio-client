@@ -36,7 +36,7 @@ export const skills = [
   {
     category: "Frontend",
     items: [
-      { name: "React", level: 90 },
+      { name: "React/Next js", level: 90 },
       { name: "JavaScript (ES6+)", level: 92 },
       { name: "TypeScript", level: 78 },
       { name: "Tailwind CSS", level: 88 },
